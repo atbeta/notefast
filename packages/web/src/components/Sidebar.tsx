@@ -114,7 +114,7 @@ function SidebarSectionLabel({
         className="w-full flex items-center gap-1 px-2.5 mb-1.5 select-none text-left group"
         aria-expanded={open}
       >
-        <span className="text-2xs font-medium uppercase tracking-[0.08em] text-sidebar-muted/55 group-hover:text-sidebar-muted transition-colors">
+        <span className="text-2xs font-medium uppercase tracking-[0.08em] text-sidebar-muted/70 group-hover:text-sidebar-muted transition-colors">
           {label}
         </span>
         <ChevronDown
@@ -126,7 +126,7 @@ function SidebarSectionLabel({
   }
   return (
     <div className="px-2.5 mb-1.5 select-none">
-      <span className="text-2xs font-medium uppercase tracking-[0.08em] text-sidebar-muted/55">
+      <span className="text-2xs font-medium uppercase tracking-[0.08em] text-sidebar-muted/70">
         {label}
       </span>
     </div>

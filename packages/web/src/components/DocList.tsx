@@ -47,10 +47,10 @@ function DocCard({ doc, onRefresh }: { doc: DocSummary; onRefresh: () => void })
   return (
     // relative 供标题链接的 ::after 定位（stretched link：整卡可点打开文档）
     <div className="card-interactive relative px-3 py-2 group flex items-center gap-3">
-      <div className="w-7 h-7 rounded-md bg-muted/70 text-foreground/55 grid place-items-center shrink-0 group-hover:bg-muted group-hover:text-foreground/80 transition-colors">
+      <div className="w-7 h-7 grid place-items-center shrink-0 text-muted-foreground/70 group-hover:text-foreground transition-colors">
         {aiExclude
-          ? <EyeOff className="w-3.5 h-3.5" strokeWidth={1.75} />
-          : <FileText className="w-3.5 h-3.5" strokeWidth={1.75} />}
+          ? <EyeOff className="w-4 h-4" strokeWidth={1.75} />
+          : <FileText className="w-4 h-4" strokeWidth={1.75} />}
       </div>
       <div className="min-w-0 flex-1">
         {editing ? (

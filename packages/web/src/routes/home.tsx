@@ -196,8 +196,8 @@ export default function HomePage() {
               }}
             />
             <div className="flex items-center justify-end gap-2">
-              <button onClick={() => setShowPinModal(false)} className="px-3 py-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors">{t('common.cancel')}</button>
-              <button onClick={() => { pin(pinName || title, listQuery); setShowPinModal(false) }} className="px-3 py-1.5 text-sm font-medium bg-foreground text-background rounded-md hover:opacity-90 transition-opacity">{t('home.pin')}</button>
+              <Button variant="ghost" size="sm" onClick={() => setShowPinModal(false)}>{t('common.cancel')}</Button>
+              <Button variant="primary" size="sm" onClick={() => { pin(pinName || title, listQuery); setShowPinModal(false) }}>{t('home.pin')}</Button>
             </div>
           </div>
         </div>
