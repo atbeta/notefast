@@ -30,7 +30,7 @@ export interface TagFilterProps {
 
 const CHIP_WRAP = 'flex flex-wrap gap-x-1.5 gap-y-1.5'
 const CHIP_FACE =
-  'inline-flex items-center gap-1.5 pl-2 pr-1.5 py-0.5 rounded-full text-xs font-mono'
+  'inline-flex items-center gap-1.5 pl-2 pr-1.5 py-0.5 rounded-full border text-xs font-mono'
 const TOGGLE_FACE =
   'inline-flex items-center justify-center w-7 h-7 rounded-full text-muted-foreground hover:bg-muted hover:text-foreground transition-colors shrink-0'
 
@@ -181,8 +181,8 @@ export default function TagFilter({ onChange }: TagFilterProps) {
                   aria-pressed={isSelected}
                   className={`${CHIP_FACE} transition-colors ${
                     isSelected
-                      ? 'bg-primary text-primary-foreground'
-                      : 'bg-muted/50 text-foreground/75 hover:bg-muted hover:text-foreground'
+                      ? 'bg-primary text-primary-foreground border-primary'
+                      : 'bg-transparent text-muted-foreground border-border/60 hover:bg-muted/50 hover:text-foreground hover:border-border'
                   }`}
                 >
                   <span>{ti.tag}</span>
