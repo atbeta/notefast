@@ -129,6 +129,8 @@ beforeAll(() => {
 })
 
 afterAll(() => {
+  // 最后一个用例启用的 adapter 是模块级状态，不复位会泄漏给共享进程里的后续文件
+  _resetForTests()
   closeDb()
   rmSync(testDir, { recursive: true, force: true })
 })
