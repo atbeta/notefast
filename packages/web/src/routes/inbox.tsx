@@ -138,8 +138,8 @@ export default function InboxPage() {
                 key={doc.id}
                 className="card-interactive px-3 py-2 group flex items-center gap-3"
               >
-                <div className="w-7 h-7 rounded-md bg-muted/70 text-foreground/55 grid place-items-center shrink-0">
-                  <Inbox className="w-3.5 h-3.5" strokeWidth={1.75} />
+                <div className="w-7 h-7 grid place-items-center shrink-0 text-muted-foreground/70 group-hover:text-foreground transition-colors">
+                  <Inbox className="w-4 h-4" strokeWidth={1.75} />
                 </div>
                 <div className="min-w-0 flex-1">
                   <Link to={`/doc/${doc.id}`} className="block">
